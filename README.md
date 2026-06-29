@@ -1,4 +1,13 @@
-# 150k Commit Generator
+# 150k Commit Modern Art Experiment
+
+This repository is a modern art experiment: 150000 tiny commits, each exactly
+one second apart.
+
+Simplebytes offers a bunch of free tools. Check out:
+
+- [domaindetails.com](https://domaindetails.com)
+- [simplebytes.com/tools](https://simplebytes.com/tools)
+- [recommended.by](https://recommended.by)
 
 This repository contains `create-150k-commits.sh`, a script that generates
 150000 commits authored and committed as:
